@@ -142,6 +142,6 @@ python -m pytest tests -q
 
 ## Archive
 
-Push this folder to GitHub, then archive the repository in Zenodo or an
-institutional repository and add the URL and DOI to the manuscript before
-submission.
+The repository is published at https://github.com/voidsidd/hyperhidrosis-research.
+Archive it in Zenodo or an institutional repository to obtain a DOI, and add the
+DOI to the manuscript before submission.
