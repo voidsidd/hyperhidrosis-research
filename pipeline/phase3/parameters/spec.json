@@ -1,0 +1,10 @@
+{
+  "depth_D_x_normal": 2.0,
+  "thermal_floor_F_x_normal": 0.75,
+  "R_s_sweat": 7.0556,
+  "R_t_sweat": 3.7037,
+  "R_s_sweat_assumption": "equals SSNA ratio unless independently measured",
+  "rho_stress_over_thermal_block": 1.0,
+  "a_channel_to_gain": 1.0,
+  "note": "clinical thresholds are author-selected, not measurements"
+}

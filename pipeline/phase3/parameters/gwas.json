@@ -1,0 +1,11 @@
+{
+  "source": "Verma 2024 PMID 39024449; Yamauchi 2026",
+  "n_total": 622870,
+  "n_case": 3836,
+  "n_control": 619034,
+  "alpha_genomewide": 5e-8,
+  "q_rare": 0.0628834,
+  "q_source_printed": 0.068,
+  "assumed_per_variant_OR": 1.5,
+  "test": "1-df log-odds burden; SKAT/SKAT-O sensitivity"
+}

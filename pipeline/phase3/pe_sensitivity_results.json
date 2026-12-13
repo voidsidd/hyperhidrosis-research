@@ -1,0 +1,94 @@
+{
+ "central": {
+  "inputs": {
+   "Q": 0.67,
+   "N": 370.0,
+   "r": 0.001,
+   "L": 0.15,
+   "D": 6e-06
+  },
+  "Pe_at_threshold": 240.1662429539862,
+  "crossover_mg_cm2_min": 0.002789734276387737
+ },
+ "tornado_one_at_a_time": {
+  "Q": {
+   "low_input": 0.3,
+   "high_input": 1.0,
+   "Pe_range": [
+    107.53712371074009,
+    358.4570790358003
+   ],
+   "fold_range": 3.333333333333333
+  },
+  "N": {
+   "low_input": 100.0,
+   "high_input": 600.0,
+   "Pe_range": [
+    148.10251648829149,
+    888.6150989297489
+   ],
+   "fold_range": 6.0
+  },
+  "r": {
+   "low_input": 0.0005,
+   "high_input": 0.002,
+   "Pe_range": [
+    60.04156073849655,
+    960.6649718159448
+   ],
+   "fold_range": 16.0
+  },
+  "L": {
+   "low_input": 0.05,
+   "high_input": 0.2,
+   "Pe_range": [
+    80.05541431799541,
+    320.22165727198166
+   ],
+   "fold_range": 4.0
+  },
+  "D": {
+   "low_input": 3e-06,
+   "high_input": 1e-05,
+   "Pe_range": [
+    144.0997457723917,
+    480.3324859079724
+   ],
+   "fold_range": 3.3333333333333335
+  }
+ },
+ "joint_uniform": {
+  "ranges": {
+   "Q": [
+    0.3,
+    1.0
+   ],
+   "N": [
+    100.0,
+    600.0
+   ],
+   "r": [
+    0.0005,
+    0.002
+   ],
+   "L": [
+    0.05,
+    0.2
+   ],
+   "D": [
+    3e-06,
+    1e-05
+   ]
+  },
+  "Pe_5_95": [
+   26.046779916380228,
+   925.9931533591961
+  ],
+  "crossover_5_95_mg_cm2_min": [
+   0.0007219402012285528,
+   0.021327000945915487
+  ],
+  "fraction_Pe_gt_1_at_threshold": 1.0
+ },
+ "note": "Order-of-magnitude duct model. r=10 um, L=1.5 mm, N=370/cm2, D=6e-6 cm2/s, Q=0.67 mg/cm2/min are assumptions, not measurements of the same duct. The measured 40x skin-flux difference is separate and does not depend on this model."
+}

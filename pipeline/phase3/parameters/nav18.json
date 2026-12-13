@@ -1,0 +1,16 @@
+{
+  "source": "Yamauchi 2026 Sci Adv PMID 42467787; PMC13378580",
+  "current_ratio_R14L": 2.038,
+  "output_ratio_KI": 1.496,
+  "KO_reduction_mean": 0.3375,
+  "drug_reduction_mean_A887826": 0.6945,
+  "R14L_current_wt_pApF": [52.0, 7.0],
+  "R14L_current_ki_pApF": [106.0, 12.0],
+  "Vhalf_wt_mV": [-16.0, 2.0],
+  "Vhalf_ki_mV": [-25.0, 2.0],
+  "scn10a_cases": [6, 32],
+  "scn10a_controls_combined": [82, 1304],
+  "q_arithmetic": 0.0628834,
+  "source_printed_q": 0.068,
+  "variants": ["p.R14L","p.E825D","p.E852K","p.G1050E","p.R1268Q","p.C1288W"]
+}

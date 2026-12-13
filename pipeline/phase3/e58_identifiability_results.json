@@ -1,0 +1,61 @@
+{
+ "true": {
+  "c": 1.9,
+  "g": 3.7,
+  "t": 1.0,
+  "phi": 0.5,
+  "beta": 0.8
+ },
+ "I_c": 2.038,
+ "R_block_measured": 0.1,
+ "design": "2x2x2: stress/thermal x drug/placebo x carrier/non-carrier + known block fraction",
+ "structural_rank": {
+  "n_observables": 8,
+  "n_params": 5,
+  "rank": 4,
+  "singular_values": [
+   10.888823017239993,
+   7.694284010920725,
+   7.5400669446349555,
+   1.3111781423304303,
+   2.2522735133828116e-11
+  ]
+ },
+ "rank_t_known_1": 4,
+ "rank_note": "with t=1 known and block fraction r measured, rank=4 for (c,g,phi,beta); with t unknown, rank=4 of 5. See check_e58_rank4.py.",
+ "synthetic_median_abs_error": {
+  "c": 0.07238825350487743,
+  "g": 0.10785880220623256,
+  "t": 0.031077531000881287,
+  "phi": 0.16750207852673588,
+  "beta": 0.3434490228879262
+ },
+ "synthetic_median_abs_error_without_genotype": {
+  "note": "NOT structurally identified: 4 carrier-only observables cannot separate g from phi/beta; a good fit does not prove identifiability. See rank_without_genotype.",
+  "fit_errors": {
+   "c": 0.08014425013723969,
+   "g": 0.07214845685483562,
+   "t": 0.06548007410111362,
+   "phi": 0.047999392013565845,
+   "beta": 0.041095839073294005
+  }
+ },
+ "rank_without_genotype": {
+  "n_observables": 4,
+  "n_params": 5,
+  "rank": 3,
+  "singular_values": [
+   10.429197931637518,
+   5.641099754528654,
+   5.636496682659571,
+   1.2764516585673898e-11
+  ]
+ },
+ "caveats": [
+  "t=1 must hold or thermal drive is not identified; here synthetic t=1 is true.",
+  "block fraction r is assumed independently measured; without it, r is an extra unknown.",
+  "carrier current ratio I_c is known in synthetic data; in reality it needs electrophysiology; I_c=2.038 is p.R14L expression-system, not every SCN10A carrier; variant-specific functional classification required.",
+  "non-carrier PPH output-level gain g_out (K=1 not required output-level; K*g_s->aK*g_s/a); \u03c6_E=\u03c6_T assumed; combined M4 needs K-blocking + neural measure.",
+  "validates observation scheme on synthetic data, not human biology; power requires trial simulation."
+ ]
+}

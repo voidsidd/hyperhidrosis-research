@@ -1,0 +1,436 @@
+{
+ "n_refs": 33,
+ "n_ok": 33,
+ "rows": [
+  {
+   "ref": 1,
+   "pmid": "9203126",
+   "ok": true,
+   "checks": {
+    "first_author": true,
+    "journal": true,
+    "year": true,
+    "title_recall": 1.0
+   },
+   "pubmed_title": "Altered response in cutaneous sympathetic outflow to mental and thermal stimuli in primary palmoplantar hyperhidrosis.",
+   "pubmed": "Iwase. j auton nerv syst. 1997"
+  },
+  {
+   "ref": 2,
+   "pmid": "42467787",
+   "ok": true,
+   "checks": {
+    "first_author": true,
+    "journal": true,
+    "year": true,
+    "title_recall": 1.0
+   },
+   "pubmed_title": "A neurocutaneous Na(V)1.8 channelopathy underlies a genetic subtype of primary idiopathic hyperhidrosis.",
+   "pubmed": "Yamauchi. sci adv. 2026"
+  },
+  {
+   "ref": 3,
+   "pmid": "25381140",
+   "ok": true,
+   "checks": {
+    "first_author": true,
+    "journal": true,
+    "year": true,
+    "title_recall": 1.0
+   },
+   "pubmed_title": "Nation wide epidemiological survey of primary palmar hyperhidrosis in the People's Republic of China.",
+   "pubmed": "Lai. clin auton res. 2015"
+  },
+  {
+   "ref": 4,
+   "pmid": "18167205",
+   "ok": true,
+   "checks": {
+    "first_author": true,
+    "journal": true,
+    "year": true,
+    "title_recall": 1.0
+   },
+   "pubmed_title": "Epidemiological survey of primary palmar hyperhidrosis in adolescents.",
+   "pubmed": "Li. chin med j engl. 2007"
+  },
+  {
+   "ref": 5,
+   "pmid": "42351253",
+   "ok": true,
+   "checks": {
+    "first_author": true,
+    "journal": true,
+    "year": true,
+    "title_recall": 1.0
+   },
+   "pubmed_title": "T2-sparing vs T2-including sympathectomy for hyperhidrosis: a meta-analysis on compensatory sweating.",
+   "pubmed": "Delgado. j cardiothorac surg. 2026"
+  },
+  {
+   "ref": 6,
+   "pmid": "36990320",
+   "ok": true,
+   "checks": {
+    "first_author": true,
+    "journal": true,
+    "year": true,
+    "title_recall": 1.0
+   },
+   "pubmed_title": "A novel lotion formulation of 20% oxybutynin hydrochloride for the treatment of primary palmar hyperhidrosis: A randomized, placebo-controlled, double-blind, phase III study.",
+   "pubmed": "Fujimoto. j am acad dermatol. 2023"
+  },
+  {
+   "ref": 7,
+   "pmid": "10552214",
+   "ok": true,
+   "checks": {
+    "first_author": true,
+    "journal": true,
+    "year": true,
+    "title_recall": 1.0
+   },
+   "pubmed_title": "Number of cell layers of the stratum corneum in normal skin - relationship to the anatomical location on the body, age, sex and physical parameters.",
+   "pubmed": "Ya-Xian. arch dermatol res. 1999"
+  },
+  {
+   "ref": 8,
+   "pmid": "33196749",
+   "ok": true,
+   "checks": {
+    "first_author": true,
+    "journal": true,
+    "year": true,
+    "title_recall": 1.0
+   },
+   "pubmed_title": "Variables Affecting Delivery of Glycopyrronium Tosylate Through Human Skin In Vitro.",
+   "pubmed": "Caserta. j drugs dermatol. 2020"
+  },
+  {
+   "ref": 9,
+   "pmid": "21995840",
+   "ok": true,
+   "checks": {
+    "first_author": true,
+    "journal": true,
+    "year": true,
+    "title_recall": 1.0
+   },
+   "pubmed_title": "The secretory clear cell of the eccrine sweat gland as the probable source of excess sweat production in hyperhidrosis.",
+   "pubmed": "Bovell. exp dermatol. 2011"
+  },
+  {
+   "ref": 10,
+   "pmid": "39322410",
+   "ok": true,
+   "checks": {
+    "first_author": true,
+    "journal": true,
+    "year": true,
+    "title_recall": 1.0
+   },
+   "pubmed_title": "State-Dependent Inhibition of Nav1.8 Sodium Channels by VX-150 and VX-548.",
+   "pubmed": "Vaelli. mol pharmacol. 2024"
+  },
+  {
+   "ref": 11,
+   "pmid": "41233910",
+   "ok": true,
+   "checks": {
+    "first_author": true,
+    "journal": true,
+    "year": true,
+    "title_recall": 1.0
+   },
+   "pubmed_title": "Pharmacological inhibition of NaV1.8 by suzetrigine reveals potent analgesic potential without tolerance development in mice.",
+   "pubmed": "Ali. mol brain. 2025"
+  },
+  {
+   "ref": 12,
+   "pmid": "40424150",
+   "ok": true,
+   "checks": {
+    "first_author": true,
+    "journal": true,
+    "year": true,
+    "title_recall": 1.0
+   },
+   "pubmed_title": "Modulation of human dorsal root ganglion neuron firing by the Nav1.8 inhibitor suzetrigine.",
+   "pubmed": "Stewart. proc natl acad sci u s a. 2025"
+  },
+  {
+   "ref": 13,
+   "pmid": "39024449",
+   "ok": true,
+   "checks": {
+    "first_author": true,
+    "journal": true,
+    "year": true,
+    "title_recall": 1.0
+   },
+   "pubmed_title": "Diversity and scale: Genetic architecture of 2068 traits in the VA Million Veteran Program.",
+   "pubmed": "Verma. science. 2024"
+  },
+  {
+   "ref": 14,
+   "pmid": "38047298",
+   "ok": true,
+   "checks": {
+    "first_author": true,
+    "journal": true,
+    "year": true,
+    "title_recall": 1.0
+   },
+   "pubmed_title": "Involvement of aquaporin 5 and Na-K-2Cl cotransporter 1 in the pathogenesis of primary focal hyperhidrosis: evidence from the primary sweat gland cell culture.",
+   "pubmed": "Lin. am j physiol cell physiol. 2024"
+  },
+  {
+   "ref": 15,
+   "pmid": "40503176",
+   "ok": true,
+   "checks": {
+    "first_author": true,
+    "journal": true,
+    "year": true,
+    "title_recall": 1.0
+   },
+   "pubmed_title": "PAI1 regulating CHRNA1 contributes to primary focal hyperhidrosis: Clinical and experimental studies.",
+   "pubmed": "Zheng. mol ther nucleic acids. 2025"
+  },
+  {
+   "ref": 16,
+   "pmid": "28796813",
+   "ok": true,
+   "checks": {
+    "first_author": true,
+    "journal": true,
+    "year": true,
+    "title_recall": 1.0
+   },
+   "pubmed_title": "A novel organotypic 3D sweat gland model with physiological functionality.",
+   "pubmed": "Klaka. plos one. 2017"
+  },
+  {
+   "ref": 17,
+   "pmid": "25894655",
+   "ok": true,
+   "checks": {
+    "first_author": true,
+    "journal": true,
+    "year": true,
+    "title_recall": 1.0
+   },
+   "pubmed_title": "Sweating on the palm and sole: physiological and clinical relevance.",
+   "pubmed": "Asahina. clin auton res. 2015"
+  },
+  {
+   "ref": 18,
+   "pmid": "26289468",
+   "ok": true,
+   "checks": {
+    "first_author": true,
+    "journal": true,
+    "year": true,
+    "title_recall": 1.0
+   },
+   "pubmed_title": "Regional brain responses associated with thermogenic and psychogenic sweating events in humans.",
+   "pubmed": "Farrell. j neurophysiol. 2015"
+  },
+  {
+   "ref": 19,
+   "pmid": "21334095",
+   "ok": true,
+   "checks": {
+    "first_author": true,
+    "journal": true,
+    "year": true,
+    "title_recall": 1.0
+   },
+   "pubmed_title": "Clinical differentiation of primary from secondary hyperhidrosis.",
+   "pubmed": "Walling. j am acad dermatol. 2011"
+  },
+  {
+   "ref": 20,
+   "pmid": "32342237",
+   "ok": true,
+   "checks": {
+    "first_author": true,
+    "journal": true,
+    "year": true,
+    "title_recall": 1.0
+   },
+   "pubmed_title": "The impact of endoscopic thoracic sympathectomy on sudomotor function in patients with palmar hyperhidrosis.",
+   "pubmed": "Hirakawa. clin auton res. 2021"
+  },
+  {
+   "ref": 21,
+   "pmid": "39294497",
+   "ok": true,
+   "checks": {
+    "first_author": true,
+    "journal": true,
+    "year": true,
+    "title_recall": 1.0
+   },
+   "pubmed_title": "Gene discovery and biological insights into anxiety disorders from a large-scale multi-ancestry genome-wide association study.",
+   "pubmed": "Friligkou. nat genet. 2024"
+  },
+  {
+   "ref": 22,
+   "pmid": "40233267",
+   "ok": true,
+   "checks": {
+    "first_author": true,
+    "journal": true,
+    "year": true,
+    "title_recall": 1.0
+   },
+   "pubmed_title": "Biological maturation and sex differences of cholinergic sweating in prepubertal children to young adults.",
+   "pubmed": "Amano. ann n y acad sci. 2025"
+  },
+  {
+   "ref": 23,
+   "pmid": "40464477",
+   "ok": true,
+   "checks": {
+    "first_author": true,
+    "journal": true,
+    "year": true,
+    "title_recall": 1.0
+   },
+   "pubmed_title": "Quantification of Palmar and Digital Epidermal Thickness and Sweat Duct Density.",
+   "pubmed": "Jones. clin anat. 2025"
+  },
+  {
+   "ref": 24,
+   "pmid": "28177721",
+   "ok": true,
+   "checks": {
+    "first_author": true,
+    "journal": true,
+    "year": true,
+    "title_recall": 1.0
+   },
+   "pubmed_title": "Mechanisms of nicotine-induced cutaneous vasodilation and sweating in young adults: roles for K(Ca), K(ATP), and K(V) channels, nitric oxide, and prostanoids.",
+   "pubmed": "Fujii. appl physiol nutr metab. 2017"
+  },
+  {
+   "ref": 25,
+   "pmid": "27453364",
+   "ok": true,
+   "checks": {
+    "first_author": true,
+    "journal": true,
+    "year": true,
+    "title_recall": 1.0
+   },
+   "pubmed_title": "Pituitary adenylate cyclase-activating polypeptide promotes eccrine gland sweat secretion.",
+   "pubmed": "Sasaki. br j dermatol. 2017"
+  },
+  {
+   "ref": 26,
+   "pmid": "38963781",
+   "ok": true,
+   "checks": {
+    "first_author": true,
+    "journal": true,
+    "year": true,
+    "title_recall": 1.0
+   },
+   "pubmed_title": "Involvement of TRPV4 in temperature-dependent perspiration in mice.",
+   "pubmed": "Kashio. elife. 2024"
+  },
+  {
+   "ref": 27,
+   "pmid": "29155098",
+   "ok": true,
+   "checks": {
+    "first_author": true,
+    "journal": true,
+    "year": true,
+    "title_recall": 1.0
+   },
+   "pubmed_title": "ORAI1 mutations abolishing store-operated Ca(2+) entry cause anhidrotic ectodermal dysplasia with immunodeficiency.",
+   "pubmed": "Lian. j allergy clin immunol. 2018"
+  },
+  {
+   "ref": 28,
+   "pmid": "41989535",
+   "ok": true,
+   "checks": {
+    "first_author": true,
+    "journal": true,
+    "year": true,
+    "title_recall": 1.0
+   },
+   "pubmed_title": "Efficacy and Safety of Topical Anticholinergics in the Treatment of Primary Axillary Hyperhidrosis: A Systematic Review and Meta-analysis.",
+   "pubmed": "Kim. clin drug investig. 2026"
+  },
+  {
+   "ref": 29,
+   "pmid": "36627476",
+   "ok": true,
+   "checks": {
+    "first_author": true,
+    "journal": true,
+    "year": true,
+    "title_recall": 1.0
+   },
+   "pubmed_title": "Hyperhidrosis: A Central Nervous Dysfunction of Sweat Secretion.",
+   "pubmed": "Wohlrab. dermatol ther heidelb. 2023"
+  },
+  {
+   "ref": 30,
+   "pmid": "18989617",
+   "ok": true,
+   "checks": {
+    "first_author": true,
+    "journal": true,
+    "year": true,
+    "title_recall": 1.0
+   },
+   "pubmed_title": "Firing properties of sudomotor neurones in hyperhidrosis and thermal sweating.",
+   "pubmed": "Macefield. clin auton res. 2008"
+  },
+  {
+   "ref": 31,
+   "pmid": "20639380",
+   "ok": true,
+   "checks": {
+    "first_author": true,
+    "journal": true,
+    "year": true,
+    "title_recall": 1.0
+   },
+   "pubmed_title": "Abnormal modulation of electrodermal activity by thermoalgesic stimuli in patients with primary palmar hyperhidrosis.",
+   "pubmed": "Schestatsky. j neurol neurosurg psychiatry. 2011"
+  },
+  {
+   "ref": 32,
+   "pmid": "758384",
+   "ok": true,
+   "checks": {
+    "first_author": true,
+    "journal": true,
+    "year": true,
+    "title_recall": 1.0
+   },
+   "pubmed_title": "Thermoregulatory sweating in palmar hyperhidrosis before and after upper thoracic sympathectomy.",
+   "pubmed": "Shih. j neurosurg. 1979"
+  },
+  {
+   "ref": 33,
+   "pmid": "33230876",
+   "ok": true,
+   "checks": {
+    "first_author": true,
+    "journal": true,
+    "year": true,
+    "title_recall": 1.0
+   },
+   "pubmed_title": "Analysis of sweating by optical coherence tomography in patients with palmoplantar hyperhidrosis.",
+   "pubmed": "Kato. j dermatol. 2021"
+  }
+ ],
+ "note": "Automated check of author/journal/year/title against PubMed. A human still verifies the exact numerical values quoted."
+}

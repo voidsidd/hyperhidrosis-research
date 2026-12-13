@@ -1,0 +1,54 @@
+{
+ "model": "M5 unified neural-glandular; reduces to M1-M4 in special cases",
+ "parameters": {
+  "c": 1.9,
+  "t": 1.0,
+  "g_c": 1.0,
+  "g_p": 3.7,
+  "lam": 1.0,
+  "K": 1.0,
+  "kappa": 1.0,
+  "phi": 0.5,
+  "beta": 0.8,
+  "I_c": 2.038,
+  "r_block": 0.1
+ },
+ "reduction_cases": {
+  "M1_command_only": {
+   "pred": {
+    "stress": 1.9,
+    "thermal": 1.0
+   },
+   "abnormality": "c only"
+  },
+  "M2_thermal_only": {
+   "pred": {
+    "stress": 1.0,
+    "thermal": 3.7
+   },
+   "abnormality": "t only"
+  },
+  "M3_shared_gain": {
+   "pred": {
+    "stress": 7.03,
+    "thermal": 3.7
+   },
+   "abnormality": "G_n shared"
+  },
+  "M4_combined_neuronal_glandular": {
+   "pred": {
+    "stress": 12.0635,
+    "thermal": 6.3492
+   },
+   "abnormality": "G_n + K/kappa/lambda"
+  },
+  "M5_unified": {
+   "pred": {
+    "stress": 7.03,
+    "thermal": 3.7
+   },
+   "abnormality": "central+peripheral+neuroeffector+gland coexisting"
+  }
+ },
+ "note": "G_s = g_c*g_p*lambda*kappa*K. R_s=c*G_s, R_t=t*G_s. SSNA measures part of G_n, not G_s; sweat ratios require independent sweat measurement. NaV1.8 peripheral gain uses the conditional G(I); carrier vs non-carrier separates channel contribution only under model conditions."
+}

@@ -1,0 +1,121 @@
+{
+ "baseline": {
+  "R_s": 7.0556,
+  "R_t": 3.7037,
+  "D": 2.0,
+  "F": 0.75,
+  "f_min": 0.7165,
+  "f_max": 0.7975,
+  "window_width": 0.081
+ },
+ "note": "Numeric window is model-derived, NOT established. Section 2.2 says SSNA ratios do not prove sweat-output ratios; Section 2.7 uses R_s_sweat=R_s_SSNA, R_t_sweat=R_t_SSNA as an EXPLICIT CONDITIONAL. Relaxing it changes the window; see scenarios. `a` (channel block -> gain block) and `rho` are assumed=1 and swept; `rho`'s biological mechanism is undemonstrated.",
+ "ssna_sweat_sensitivity": [
+  {
+   "scenario": "SSNA == sweat (conditional baseline)",
+   "R_s_sweat": 7.0556,
+   "R_t_sweat": 3.7037,
+   "f_min": 0.7165,
+   "f_max": 0.7975,
+   "window_width": 0.081,
+   "window_present": true
+  },
+  {
+   "scenario": "sweat amplification smaller",
+   "R_s_sweat": 4.0,
+   "R_t_sweat": 2.5,
+   "f_min": 0.5,
+   "f_max": 0.7,
+   "window_width": 0.2,
+   "window_present": true
+  },
+  {
+   "scenario": "sweat amplification equal",
+   "R_s_sweat": 3.0,
+   "R_t_sweat": 3.0,
+   "f_min": 0.3333,
+   "f_max": 0.75,
+   "window_width": 0.4167,
+   "window_present": true
+  },
+  {
+   "scenario": "sweat stress amp 5 / thermal 3",
+   "R_s_sweat": 5.0,
+   "R_t_sweat": 3.0,
+   "f_min": 0.6,
+   "f_max": 0.75,
+   "window_width": 0.15,
+   "window_present": true
+  },
+  {
+   "scenario": "sweat stress amp 3 / thermal 2",
+   "R_s_sweat": 3.0,
+   "R_t_sweat": 2.0,
+   "f_min": 0.3333,
+   "f_max": 0.625,
+   "window_width": 0.2917,
+   "window_present": true
+  },
+  {
+   "scenario": "sweat ratios inverted-ish",
+   "R_s_sweat": 3.0,
+   "R_t_sweat": 4.0,
+   "f_min": 0.3333,
+   "f_max": 0.8125,
+   "window_width": 0.4792,
+   "window_present": true
+  }
+ ],
+ "use_dependence": [
+  {
+   "rho_stress_over_thermal_block": 1.0,
+   "f_min": 0.7165,
+   "f_max": 0.7975,
+   "window_width": 0.081
+  },
+  {
+   "rho_stress_over_thermal_block": 1.25,
+   "f_min": 0.5732,
+   "f_max": 0.7975,
+   "window_width": 0.2243
+  },
+  {
+   "rho_stress_over_thermal_block": 1.5,
+   "f_min": 0.4777,
+   "f_max": 0.6667,
+   "window_width": 0.189
+  },
+  {
+   "rho_stress_over_thermal_block": 2.0,
+   "f_min": 0.3583,
+   "f_max": 0.5,
+   "window_width": 0.1417
+  },
+  {
+   "rho_stress_over_thermal_block": 3.0,
+   "f_min": 0.2388,
+   "f_max": 0.3333,
+   "window_width": 0.0945
+  }
+ ],
+ "monte_carlo": {
+  "n": 100000,
+  "P_window_present": 0.98156,
+  "width_median": 0.1722145842547843,
+  "width_95CI": [
+   0.022087056894369066,
+   0.34474037091958715
+  ],
+  "f_min_median": 0.4694119755784427,
+  "f_max_median": 0.6573229021999678,
+  "channel_width_median": 0.17566061671020294
+ },
+ "missing_measurement_ranking": [
+  "independent palmar sweat-output ratios (R_s_sweat, R_t_sweat)",
+  "thermal-drive t independent measurement",
+  "sweat-layer transfer lambda and neuroeffector gain",
+  "drug block fraction r and channel->gain mapping a",
+  "clinical thresholds D and F",
+  "use-dependent rho (stress vs thermal block ratio)",
+  "gland capacity K vs neuronal gain G_n separation"
+ ]
+}

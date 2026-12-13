@@ -1,0 +1,125 @@
+{
+ "observables": "stimulus-evoked increments (not total output); additive baseline cancels only if resting output is unchanged",
+ "models": {
+  "M1": "emotional-command-only",
+  "M2": "thermal-drive-only",
+  "M3": "shared-postganglionic-gain",
+  "M4": "combined neuronal + glandular (G and K)"
+ },
+ "static_fit_to_iwase": {
+  "M1": {
+   "params": [
+    7.0556
+   ],
+   "rms_residual": 1.9118046042940686
+  },
+  "M2": {
+   "params": [
+    3.7037
+   ],
+   "rms_residual": 4.281955824153258
+  },
+  "M3": {
+   "params": [
+    2.624611099910266,
+    2.6882458956129653,
+    1.377738549147966
+   ],
+   "rms_residual": 1.1960019888044928e-08
+  },
+  "M4": {
+   "params": [
+    2.1875683338530405,
+    1.9525351345184847,
+    1.1483214518291593,
+    1.6518608722261032
+   ],
+   "rms_residual": 1.5584692588267352e-09
+  }
+ },
+ "structural_rank": {
+  "M1": {
+   "rank": 1,
+   "singular_values": [
+    1.0000000000065512
+   ]
+  },
+  "M2": {
+   "rank": 1,
+   "singular_values": [
+    1.0000000000065512
+   ]
+  },
+  "M3": {
+   "rank": 2,
+   "singular_values": [
+    2.6191601707639816,
+    1.5000000000011326
+   ]
+  },
+  "M4": {
+   "rank": 2,
+   "singular_values": [
+    4.151204644450223,
+    1.5000000000011326
+   ]
+  }
+ },
+ "synthetic_parameter_recovery": {
+  "M3_static": {
+   "param0": 0.10819491556417749,
+   "param1": 0.11494681084467295,
+   "param2": 0.073724029443344
+  },
+  "M3_with_known_gain_block_0.9": {
+   "param0": 0.11744929973362339,
+   "param1": 0.16747769245236221,
+   "param2": 0.04384056731518726
+  },
+  "M4_with_known_gain_and_K_block_0.9": {
+   "param0": 0.0638621872552485,
+   "param1": 0.08226942752634603,
+   "param2": 0.05526476780337081,
+   "param3": 0.052974620953839535
+  }
+ },
+ "falsification_table": {
+  "M1": {
+   "predicted": {
+    "stress": 7.056,
+    "thermal": 1.0
+   },
+   "fits_stress": true,
+   "fits_thermal": false,
+   "fits_all": false
+  },
+  "M2": {
+   "predicted": {
+    "stress": 1.0,
+    "thermal": 3.704
+   },
+   "fits_stress": false,
+   "fits_thermal": true,
+   "fits_all": false
+  },
+  "M3": {
+   "predicted": {
+    "stress": 7.056,
+    "thermal": 3.704
+   },
+   "fits_stress": true,
+   "fits_thermal": true,
+   "fits_all": true
+  },
+  "M4": {
+   "predicted": {
+    "stress": 7.056,
+    "thermal": 3.704
+   },
+   "fits_stress": true,
+   "fits_thermal": true,
+   "fits_all": true
+  }
+ },
+ "note": "M1 cannot fit thermal; M2 cannot fit stress; M3 fits both products but is rank-2; M4 is statically indistinguishable from M3; a known drug block on G (and on K for M4) plus stress/thermal pre/post separates them. Synthetic recovery uses known truth; it validates the observation scheme, not the biology."
+}

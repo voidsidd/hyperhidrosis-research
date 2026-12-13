@@ -1,0 +1,238 @@
+{
+ "base": {
+  "n_case": 3836,
+  "n_control": 619034,
+  "alpha": 5e-08,
+  "q_observed_82_1304": 0.06288343558282208,
+  "q_source_printed": 0.068
+ },
+ "headline": {
+  "power_OR1.5_q0.0629": 0.9605,
+  "power_OR1.5_q0.068": 0.9775
+ },
+ "carrier_frequency_and_OR_sensitivity": [
+  {
+   "q": 0.005,
+   "OR": 1.25,
+   "power_genomewide": 0.0,
+   "power_genelevel_0.05": 0.1906
+  },
+  {
+   "q": 0.005,
+   "OR": 1.5,
+   "power_genomewide": 0.0005,
+   "power_genelevel_0.05": 0.5769
+  },
+  {
+   "q": 0.005,
+   "OR": 2.0,
+   "power_genomewide": 0.1119,
+   "power_genelevel_0.05": 0.9886
+  },
+  {
+   "q": 0.01,
+   "OR": 1.25,
+   "power_genomewide": 0.0,
+   "power_genelevel_0.05": 0.3328
+  },
+  {
+   "q": 0.01,
+   "OR": 1.5,
+   "power_genomewide": 0.0078,
+   "power_genelevel_0.05": 0.8579
+  },
+  {
+   "q": 0.01,
+   "OR": 2.0,
+   "power_genomewide": 0.6892,
+   "power_genelevel_0.05": 1.0
+  },
+  {
+   "q": 0.02,
+   "OR": 1.25,
+   "power_genomewide": 0.0005,
+   "power_genelevel_0.05": 0.5731
+  },
+  {
+   "q": 0.02,
+   "OR": 1.5,
+   "power_genomewide": 0.1137,
+   "power_genelevel_0.05": 0.9888
+  },
+  {
+   "q": 0.02,
+   "OR": 2.0,
+   "power_genomewide": 0.9977,
+   "power_genelevel_0.05": 1.0
+  },
+  {
+   "q": 0.03,
+   "OR": 1.25,
+   "power_genomewide": 0.0022,
+   "power_genelevel_0.05": 0.741
+  },
+  {
+   "q": 0.03,
+   "OR": 1.5,
+   "power_genomewide": 0.3801,
+   "power_genelevel_0.05": 0.9993
+  },
+  {
+   "q": 0.03,
+   "OR": 2.0,
+   "power_genomewide": 1.0,
+   "power_genelevel_0.05": 1.0
+  },
+  {
+   "q": 0.0629,
+   "OR": 1.25,
+   "power_genomewide": 0.0382,
+   "power_genelevel_0.05": 0.9572
+  },
+  {
+   "q": 0.0629,
+   "OR": 1.5,
+   "power_genomewide": 0.9605,
+   "power_genelevel_0.05": 1.0
+  },
+  {
+   "q": 0.0629,
+   "OR": 2.0,
+   "power_genomewide": 1.0,
+   "power_genelevel_0.05": 1.0
+  },
+  {
+   "q": 0.068,
+   "OR": 1.25,
+   "power_genomewide": 0.0504,
+   "power_genelevel_0.05": 0.9679
+  },
+  {
+   "q": 0.068,
+   "OR": 1.5,
+   "power_genomewide": 0.9775,
+   "power_genelevel_0.05": 1.0
+  },
+  {
+   "q": 0.068,
+   "OR": 2.0,
+   "power_genomewide": 1.0,
+   "power_genelevel_0.05": 1.0
+  },
+  {
+   "q": 0.1,
+   "OR": 1.25,
+   "power_genomewide": 0.1722,
+   "power_genelevel_0.05": 0.9946
+  },
+  {
+   "q": 0.1,
+   "OR": 1.5,
+   "power_genomewide": 0.9995,
+   "power_genelevel_0.05": 1.0
+  },
+  {
+   "q": 0.1,
+   "OR": 2.0,
+   "power_genomewide": 1.0,
+   "power_genelevel_0.05": 1.0
+  },
+  {
+   "q": 0.15,
+   "OR": 1.25,
+   "power_genomewide": 0.4394,
+   "power_genelevel_0.05": 0.9996
+  },
+  {
+   "q": 0.15,
+   "OR": 1.5,
+   "power_genomewide": 1.0,
+   "power_genelevel_0.05": 1.0
+  },
+  {
+   "q": 0.15,
+   "OR": 2.0,
+   "power_genomewide": 1.0,
+   "power_genelevel_0.05": 1.0
+  },
+  {
+   "q": 0.188,
+   "OR": 1.25,
+   "power_genomewide": 0.6159,
+   "power_genelevel_0.05": 0.9999
+  },
+  {
+   "q": 0.188,
+   "OR": 1.5,
+   "power_genomewide": 1.0,
+   "power_genelevel_0.05": 1.0
+  },
+  {
+   "q": 0.188,
+   "OR": 2.0,
+   "power_genomewide": 1.0,
+   "power_genelevel_0.05": 1.0
+  }
+ ],
+ "variant_effect_heterogeneity_mixed_direction": [
+  {
+   "p_protective": 0.0,
+   "effective_OR_burden": 1.5,
+   "burden_power_at_q0.0629": 0.9605,
+   "note": "mixed-direction burden power falls; SKAT/SKAT-O recommended"
+  },
+  {
+   "p_protective": 0.1,
+   "effective_OR_burden": 1.3832,
+   "burden_power_at_q0.0629": 0.5504,
+   "note": "mixed-direction burden power falls; SKAT/SKAT-O recommended"
+  },
+  {
+   "p_protective": 0.25,
+   "effective_OR_burden": 1.2247,
+   "burden_power_at_q0.0629": 0.0163,
+   "note": "mixed-direction burden power falls; SKAT/SKAT-O recommended"
+  },
+  {
+   "p_protective": 0.5,
+   "effective_OR_burden": 1.0,
+   "burden_power_at_q0.0629": 0.0,
+   "note": "mixed-direction burden power falls; SKAT/SKAT-O recommended"
+  }
+ ],
+ "heterogeneity_logOR_sd": [
+  {
+   "or_sd": 0.0,
+   "power_OR1.5": 0.9605
+  },
+  {
+   "or_sd": 0.1,
+   "power_OR1.5": 0.0276
+  },
+  {
+   "or_sd": 0.25,
+   "power_OR1.5": 0.0001
+  },
+  {
+   "or_sd": 0.5,
+   "power_OR1.5": 0.0
+  }
+ ],
+ "ancestry_effective_N_sensitivity": [
+  {
+   "effective_N_factor": 1.0,
+   "power_OR1.5_q0.0629": 0.9605
+  },
+  {
+   "effective_N_factor": 0.5,
+   "power_OR1.5_q0.0629": 0.3613
+  },
+  {
+   "effective_N_factor": 0.25,
+   "power_OR1.5_q0.0629": 0.0323
+  }
+ ],
+ "exome_availability": "Not a number. The MVP common-variant GWAS does not establish that exome/WES/WGS calls with QC exist at this sample size; burden/SKAT/SKAT-O require them. SKAT/SKAT-O not computed without exome data (skat_skato.R).",
+ "multiple_testing": "genome-wide 5e-8; gene-level 0.05 shown",
+ "note": "96% remains a design calculation. Effective carrier frequency, per-variant OR, mixed directions, heterogeneity, ancestry, multiple testing and exome availability all move it; it is not evidence the architecture exists."
+}

@@ -1,0 +1,40 @@
+{
+ "inputs": {
+  "current_ratio": 2.0384615384615383,
+  "current_ratio_SE": 0.3585447590059529,
+  "output_ratio": 1.496,
+  "output_ratio_SE": 0.1439878467093664,
+  "drug_reduction": 0.6944999999999999,
+  "drug_reduction_SE": 0.036124783736376884,
+  "printed_pm_treated_as": "SEM; if SD, scale by 1/sqrt(n)"
+ },
+ "beta_by_phi": {
+  "0.3375": [
+   0.7138328271233977,
+   1.2591230588426883,
+   2.2704029455658477
+  ],
+  "0.543": [
+   0.4931591169565261,
+   0.9052534651924307,
+   1.6542782194126762
+  ],
+  "0.7": [
+   0.39948851691318155,
+   0.7479305636837165,
+   1.3770405793619322
+  ],
+  "1.0": [
+   0.2934477048367609,
+   0.5633792697476238,
+   1.0471260360933716
+  ]
+ },
+ "phi_min": [
+  0.4072292655073581,
+  0.5453074040083343,
+  0.665810870858812
+ ],
+ "note": "Phenomenological G(I)=1+phi(I^beta-1); current density is an expression-system measurement; the mouse sweat ratio is a different evidence class. The interval is a measurement-error sensitivity envelope, not a biological confidence interval.",
+ "n_draws_kept": 360987
+}

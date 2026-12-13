@@ -1,0 +1,12 @@
+{
+  "source": "Vaelli 2024 PMID 39322410; Ali 2025 PMID 41233910; prescribing information",
+  "IC50_human_use_dependent_nM": 0.27,
+  "IC50_mouse_DRG_uM": 0.35,
+  "Cmax_ug_mL": 0.62,
+  "protein_bound": 0.99,
+  "MW": 473.39,
+  "M6_ug_mL": 1.5,
+  "M6_bound": 0.96,
+  "M6_potency_loss": 3.7,
+  "t_half_effective_h": 23.6
+}

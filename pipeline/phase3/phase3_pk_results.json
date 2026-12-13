@@ -1,0 +1,24 @@
+{
+ "inputs": {
+  "MW": 473.39,
+  "Cmax_ug_ml": 0.62,
+  "protein_bound": 0.99,
+  "M6_ug_ml": 1.5,
+  "M6_bound": 0.96,
+  "M6_potency_loss": 3.7,
+  "IC50_human_nM": 0.27,
+  "IC50_mouse_nM": 350.0
+ },
+ "free_parent_nM": 13.097023595766716,
+ "m6_free_nM": 126.74538963645209,
+ "m6_equivalents_nM": 34.25551071255462,
+ "total_active_equivalents_nM": 47.35253430832133,
+ "multiples": {
+  "parent_over_human_IC50": 48.50749479913598,
+  "total_over_human_IC50": 175.3797566974864,
+  "parent_below_mouse_IC50_fold": 26.72362903225804,
+  "total_below_mouse_IC50_fold": 7.391367856281643,
+  "species_IC50_gap": 1296.2962962962963
+ },
+ "caveat": "Free plasma concentration is an upper bound on the periglandular concentration. The IC50 is use-dependent, the mouse value is from DRG neurons rather than a recombinant channel, and the species gap is therefore assay-confounded. These multiples bound the exposure; they do not predict the sweat effect."
+}

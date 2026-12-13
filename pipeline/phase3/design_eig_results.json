@@ -1,0 +1,157 @@
+{
+ "reference": {
+  "c": 1.9,
+  "g": 3.7,
+  "phi": 0.5,
+  "beta": 0.8
+ },
+ "I_c": 2.038,
+ "R_block_measured": 0.1,
+ "noise_log_sd": 0.12,
+ "prior_log_sd": {
+  "c": 0.3,
+  "g": 0.3,
+  "phi": 0.5,
+  "beta": 0.4
+ },
+ "prior_note": "broad log-normal priors; narrow variant doubles precision",
+ "designs": {
+  "observational": {
+   "design": "observational",
+   "n_carriers": 30,
+   "eig_nats": 5.426311161932494,
+   "posterior_sd": {
+    "c": 0.030791957009728227,
+    "g": 0.1676609984637463,
+    "phi": 0.4618127819101526,
+    "beta": 0.36621924274503603
+   },
+   "rank": 2
+  },
+  "lean_2x2": {
+   "design": "lean_2x2",
+   "n_carriers": 30,
+   "eig_nats": 9.058528274340535,
+   "posterior_sd": {
+    "c": 0.02183667248197006,
+    "g": 0.05319802194270581,
+    "phi": 0.2578528221918844,
+    "beta": 0.336383947205351
+   },
+   "rank": 3
+  },
+  "full_2x2x2": {
+   "design": "full_2x2x2",
+   "n_carriers": 30,
+   "eig_nats": 10.98512890678927,
+   "posterior_sd": {
+    "c": 0.015466184428751362,
+    "g": 0.013212642883601574,
+    "phi": 0.07528614123388307,
+    "beta": 0.10055257753771792
+   },
+   "rank": 4
+  }
+ },
+ "genotype_increment": {
+  "n_carriers_6": {
+   "eig_full": 9.204449241508648,
+   "eig_lean": 9.058528274340535,
+   "delta_eig": 0.14592096716811298,
+   "posterior_sd": {
+    "c": 0.019944689019097014,
+    "g": 0.014657332142621608,
+    "phi": 0.12208025360539843,
+    "beta": 0.16399846457994807
+   }
+  },
+  "n_carriers_12": {
+   "eig_full": 9.923856719769462,
+   "eig_lean": 9.058528274340535,
+   "delta_eig": 0.8653284454289274,
+   "posterior_sd": {
+    "c": 0.018472483363128078,
+    "g": 0.014153185655258929,
+    "phi": 0.0971036239457882,
+    "beta": 0.13049958429665004
+   }
+  },
+  "n_carriers_20": {
+   "eig_full": 10.4999353024144,
+   "eig_lean": 9.058528274340535,
+   "delta_eig": 1.441407028073865,
+   "posterior_sd": {
+    "c": 0.016936731733007197,
+    "g": 0.013658660842503601,
+    "phi": 0.08346979345424675,
+    "beta": 0.11186091390786512
+   }
+  },
+  "n_carriers_30": {
+   "eig_full": 10.98512890678927,
+   "eig_lean": 9.058528274340535,
+   "delta_eig": 1.9266006324487357,
+   "posterior_sd": {
+    "c": 0.015466184428751362,
+    "g": 0.013212642883601574,
+    "phi": 0.07528614123388307,
+    "beta": 0.10055257753771792
+   }
+  }
+ },
+ "prior_sensitivity": {
+  "lean_2x2": {
+   "narrow_prior": {
+    "design": "lean_2x2",
+    "n_carriers": 30,
+    "eig_nats": 6.9938327924764305,
+    "posterior_sd": {
+     "c": 0.02162441509816391,
+     "g": 0.02960668409877978,
+     "phi": 0.12993858890165078,
+     "beta": 0.1684195742670264
+    },
+    "rank": 3
+   },
+   "broad_prior": {
+    "design": "lean_2x2",
+    "n_carriers": 30,
+    "eig_nats": 9.058528274340535,
+    "posterior_sd": {
+     "c": 0.02183667248197006,
+     "g": 0.05319802194270581,
+     "phi": 0.2578528221918844,
+     "beta": 0.336383947205351
+    },
+    "rank": 3
+   }
+  },
+  "full_2x2x2": {
+   "narrow_prior": {
+    "design": "full_2x2x2",
+    "n_carriers": 30,
+    "eig_nats": 8.334406332578878,
+    "posterior_sd": {
+     "c": 0.015389768677811829,
+     "g": 0.012745226717995101,
+     "phi": 0.06776296526920007,
+     "beta": 0.08989654124221134
+    },
+    "rank": 4
+   },
+   "broad_prior": {
+    "design": "full_2x2x2",
+    "n_carriers": 30,
+    "eig_nats": 10.98512890678927,
+    "posterior_sd": {
+     "c": 0.015466184428751362,
+     "g": 0.013212642883601574,
+     "phi": 0.07528614123388307,
+     "beta": 0.10055257753771792
+    },
+    "rank": 4
+   }
+  }
+ },
+ "note": "Laplace / D-optimality approximation of expected information gain. nats: 1 nat = 1.44 bits. The observational design cannot separate phi or beta (rank 2). The lean 2x2 design is rank 3. The genotype arm supplies the 4th rank but its incremental EIG depends on the number of carriers. Design calculation on a synthetic model, not human evidence."
+}

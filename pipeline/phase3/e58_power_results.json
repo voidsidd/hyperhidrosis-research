@@ -1,0 +1,60 @@
+{
+ "paired_primary": {
+  "note": "d = mean change / SD of change; exact noncentral t",
+  "d80": {
+   "18": 0.7007225007955068,
+   "24": 0.5971841002912126,
+   "27": 0.5601335195837774,
+   "30": 0.529235615112953,
+   "36": 0.48024111750403553
+  },
+  "power_at_d_0.53": {
+   "18": 0.5638584761187763,
+   "24": 0.7008795585086464,
+   "27": 0.7552484963723807,
+   "30": 0.8011296659223621,
+   "36": 0.8711115309681581
+  },
+  "missingness": {
+   "0pct": 0.529235615112953,
+   "10pct_n_eff_27": 0.5601335195837774,
+   "20pct_n_eff_24": 0.5971841002912126
+  }
+ },
+ "within_subject_correlation": {
+  "note": "if d_std is the between-subject standardised effect, SD(diff)=sigma*sqrt(2(1-rho)); at n=30 the detectable d_std is d80_paired(30)*sqrt(2(1-rho))",
+  "detectable_d_std_at_n30": {
+   "0.0": 0.7484521845836056,
+   "0.3": 0.6262000246132062,
+   "0.5": 0.529235615112953,
+   "0.7": 0.4099441447104611
+  }
+ },
+ "genotype_interaction": {
+  "note": "two-sample comparison of drug response, 30 non-carriers",
+  "d80_by_carrier_n": {
+   "6": 1.2897143087053229,
+   "12": 0.9806770320841774,
+   "20": 0.8253839205742546,
+   "30": 0.7356210695976684
+  },
+  "power_at_d_0.7": {
+   "6": 0.33063541912017486,
+   "12": 0.5160331090163071,
+   "20": 0.6613645970172912,
+   "30": 0.7599049180681136
+  }
+ },
+ "binary_responder_endpoint": {
+  "p_oxybutynin": 0.528,
+  "p_placebo": 0.243,
+  "n_per_group_80pct": 44.58453045421614,
+  "note": "normal approximation; the continuous gravimetric endpoint is better powered"
+ },
+ "lognormal_check": {
+  "note": "multiplicative sigma_log=0.5, rho_log=0.5, n=30; log effect calibrated so the raw standardised effect is 0.53",
+  "calibrated_log_effect": 0.3049736468021287,
+  "power_raw_t": 0.842,
+  "power_log_t": 0.8975
+ }
+}

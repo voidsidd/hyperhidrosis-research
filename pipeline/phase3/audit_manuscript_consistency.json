@@ -1,0 +1,9 @@
+{
+ "abstract_numbers_missing_from_body": [],
+ "invariant_failures": [],
+ "palmar_attached_to_iwase_or_tibial": [],
+ "required_phrases_missing": [],
+ "table5_missing_rows": [],
+ "table5_has_falsifier_scope": true,
+ "pass": true
+}

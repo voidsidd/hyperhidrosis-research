@@ -1,0 +1,61 @@
+{
+ "unbalanced_backticks": [],
+ "unbalanced_bold": [],
+ "doubled_words": [],
+ "table_rows": [],
+ "first_person_I": [
+  [
+   104,
+   "`G(I)` below is written with `\u03c6 = \u03c6_E` for the emotional limb."
+  ],
+  [
+   106,
+   "Let `I` be NaV1.8 current relative to wild type, `\u03c6` the fraction of emotional output through the channel, and `\u03b2` the exponent mapping current to output."
+  ],
+  [
+   106,
+   "**`G(I)` below is a phenomenological model, not an established biological transfer function.** Increased current density in an expression system need not transl"
+  ],
+  [
+   109,
+   "G(I) = 1 + \u03c6 \u00b7 (I^\u03b2 \u2212 1)"
+  ],
+  [
+   112,
+   "At `I = 1`, `G = 1`."
+  ],
+  [
+   112,
+   "At `I = 0` (knockout), `G = 1 \u2212 \u03c6`, so the output reduction equals `\u03c6`."
+  ],
+  [
+   112,
+   "At `I = 2.038` (the knock-in current ratio), the output ratio is `1 + \u03c6(2.038^\u03b2 \u2212 1)`, which the mouse data fix at 1.496."
+  ],
+  [
+   228,
+   "A non-carrier has no channel factor; under drug `I \u2192 rI`; `t = 1`."
+  ],
+  [
+   327,
+   "Hirakawa N, Higashimoto I, Takamori A, et al."
+  ]
+ ],
+ "duplicate_sentences": [],
+ "citation_out_of_range": [],
+ "missing_figures": [],
+ "replacement_chars": [],
+ "trailing_whitespace": [],
+ "summary": {
+  "unbalanced_backticks": 0,
+  "unbalanced_bold": 0,
+  "doubled_words": 0,
+  "table_rows": 0,
+  "first_person_I": 9,
+  "duplicate_sentences": 0,
+  "citation_out_of_range": 0,
+  "missing_figures": 0,
+  "replacement_chars": 0,
+  "trailing_whitespace": 0
+ }
+}

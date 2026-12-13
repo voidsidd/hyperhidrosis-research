@@ -1,0 +1,111 @@
+{
+ "iwase": {
+  "ratio_of_increases": 7.055555555555555,
+  "fieller_95ci": [
+   0.7242461201799353,
+   39.35524915197775
+  ],
+  "fieller_95ci_printed_as_SEM": [
+   0.7242461201799353,
+   39.35524915197775
+  ],
+  "fieller_95ci_if_printed_SD": [
+   3.9051148808534575,
+   12.306808369169241
+  ],
+  "fieller_95ci_scale": "sa/sb are standard errors; printed +/- unknown; if printed SD divide by sqrt(n); if printed SEM use printed",
+  "lognormal_95ci": [
+   2.119451059661861,
+   23.48762146245213
+  ],
+  "lognormal_95ci_if_printed_SD": [
+   4.120482332134592,
+   12.081319657483439
+  ],
+  "note": "Ratio of mental-stress increases (+1003.3% vs +142.2%); n=5/group; source prints +/- but not SD vs SEM. Fieller uses standard error; if printed +/- is SD divide by sqrt(5); if printed +/- is SEM use printed; independent groups; raw covariance unknown."
+ },
+ "transfer": {
+  "current_ratio": 2.0384615384615383,
+  "output_ratio": 1.496,
+  "ko_reduction": 0.3375,
+  "drug_reduction": 0.6945,
+  "beta_if_phi_1": 0.5655679514236843,
+  "beta_if_phi_ko": 1.2694103653855722,
+  "phi_min_complete_block": 0.542972,
+  "phi_min_by_remaining_current": {
+   "0.0": 0.542972,
+   "0.05": 0.6475211547304218,
+   "0.1": 0.8428450484033927,
+   "0.2": 1.0,
+   "0.3": 1.0
+  },
+  "beta_table": [
+   {
+    "phi": 1.0,
+    "beta": 0.5655679514236843
+   },
+   {
+    "phi": 0.8,
+    "beta": 0.6773789409750781
+   },
+   {
+    "phi": 0.7,
+    "beta": 0.75212170405918
+   },
+   {
+    "phi": 0.6,
+    "beta": 0.8459656338584219
+   },
+   {
+    "phi": 0.543,
+    "beta": 0.9111329467448572
+   },
+   {
+    "phi": 0.5,
+    "beta": 0.9676265570370286
+   },
+   {
+    "phi": 0.4,
+    "beta": 1.132380093406339
+   },
+   {
+    "phi": 0.3375,
+    "beta": 1.2694103653855722
+   }
+  ],
+  "predicted_reduction_10pct_current": [
+   {
+    "phi": 0.8428450484033927,
+    "beta": 0.6497928821665937,
+    "reduction": 0.6945
+   },
+   {
+    "phi": 0.6,
+    "beta": 0.8459656338584219,
+    "reduction": 0.6281691465964782
+   },
+   {
+    "phi": 0.7,
+    "beta": 0.75212170405918,
+    "reduction": 0.6579908336971947
+   },
+   {
+    "phi": 0.8,
+    "beta": 0.6773789409750781,
+    "reduction": 0.6842166505693762
+   },
+   {
+    "phi": 0.9,
+    "beta": 0.6163639010867487,
+    "reduction": 0.7074247464780501
+   },
+   {
+    "phi": 1.0,
+    "beta": 0.5655679514236843,
+    "reduction": 0.7280856995001432
+   }
+  ],
+  "paper_value": 0.58,
+  "verdict": "beta=0.58 is the special case phi=1. The knockout fixes phi_chronic=0.3375, which implies beta=1.269. The acute drug data require phi_acute>=0.543 even with complete block, so beta_acute<=0.911. The exponent is not identified by the published data; the honest bound is 0.57<=beta<=0.91 for phi_acute in [0.543,1]."
+ }
+}

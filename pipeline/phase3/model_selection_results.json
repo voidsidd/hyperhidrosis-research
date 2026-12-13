@@ -1,0 +1,106 @@
+{
+ "synthetic": [
+  {
+   "truth": "M1",
+   "fits": {
+    "M1": {
+     "rss": 0.0106,
+     "k": 1,
+     "aic": -21.732,
+     "bic": -22.346
+    },
+    "M3": {
+     "rss": 0.0007,
+     "k": 3,
+     "aic": -28.426,
+     "bic": -30.267
+    },
+    "M4": {
+     "rss": 0.0007,
+     "k": 4,
+     "aic": -26.426,
+     "bic": -28.88
+    }
+   }
+  },
+  {
+   "truth": "M3",
+   "fits": {
+    "M1": {
+     "rss": 6.9268,
+     "k": 1,
+     "aic": 4.196,
+     "bic": 3.583
+    },
+    "M3": {
+     "rss": 0.003,
+     "k": 3,
+     "aic": -22.759,
+     "bic": -24.6
+    },
+    "M4": {
+     "rss": 0.003,
+     "k": 4,
+     "aic": -20.759,
+     "bic": -23.214
+    }
+   }
+  },
+  {
+   "truth": "M4",
+   "fits": {
+    "M1": {
+     "rss": 16.7007,
+     "k": 1,
+     "aic": 7.717,
+     "bic": 7.103
+    },
+    "M3": {
+     "rss": 0.0043,
+     "k": 3,
+     "aic": -21.312,
+     "bic": -23.154
+    },
+    "M4": {
+     "rss": 0.0043,
+     "k": 4,
+     "aic": -19.312,
+     "bic": -21.767
+    }
+   }
+  }
+ ],
+ "observation_discrimination": {
+  "observation_sets": [
+   {
+    "set": "stress only",
+    "distinguishes": "nothing about thermal; cannot separate t vs g"
+   },
+   {
+    "set": "stress + thermal",
+    "distinguishes": "command-only vs thermal-only; NOT G vs K; rank2"
+   },
+   {
+    "set": "+ drug/placebo",
+    "distinguishes": "causal perturbation; G-block effect"
+   },
+   {
+    "set": "+ genotype",
+    "distinguishes": "channel contribution phi; E58"
+   },
+   {
+    "set": "+ K-blocking drug",
+    "distinguishes": "neuronal G vs glandular K (M3 vs M4)"
+   },
+   {
+    "set": "+ periglandular ACh",
+    "distinguishes": "neuroeffector lambda"
+   },
+   {
+    "set": "+ neural firing",
+    "distinguishes": "central vs peripheral gain"
+   }
+  ],
+  "note": "Fitting existing data is not enough; a good model predicts observations alternatives cannot. Nested LRT M1-in-M3, M3-in-M4; AIC/BIC; Bayesian model comparison for probabilistic formulations. See also `model_comparison.py`."
+ }
+}

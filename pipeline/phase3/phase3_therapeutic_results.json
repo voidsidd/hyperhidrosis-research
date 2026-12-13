@@ -1,0 +1,239 @@
+{
+ "model": {
+  "C": 1.905,
+  "G": 3.704,
+  "T": 1.0,
+  "K": 1.0,
+  "stress_abs_x_normal": 7.056120000000001,
+  "thermal_abs_x_normal": 3.704
+ },
+ "spec": {
+  "depth_abs_x_normal": 2.0,
+  "floor_abs_x_normal": 0.75,
+  "note": "absolute, not fractional: the drives start at different distances above normal, so equal fractional blocking is not equal clinical effect"
+ },
+ "windows": {
+  "shared_gain_or_throughput": {
+   "f_min": 0.7165581084221924,
+   "f_max": 0.7975161987041037,
+   "width": 0.08095809028191137,
+   "reading": "a narrow 8-percentage-point window; below f_min the patient is still hyperhidrotic, above f_max model violates prespecified thermal-output floor"
+  },
+  "command": {
+   "f_min": 0.7165581084221924,
+   "f_max": 1.0,
+   "width": 0.28344189157780764,
+   "reading": "wide window, but every point of it is bought with central autonomic blockade; thermal output stays at 3.70 x normal, which is itself abnormal"
+  },
+  "use_dependent": {
+   "ratio_1.00": {
+    "f_min": 0.7165581084221924,
+    "f_max": 0.7975161987041037,
+    "width": 0.08095809028191137
+   },
+   "ratio_1.25": {
+    "f_min": 0.5732464867377539,
+    "f_max": 0.7975161987041037,
+    "width": 0.22426971196634982
+   },
+   "ratio_1.50": {
+    "f_min": 0.4777054056147949,
+    "f_max": 0.6666666666666666,
+    "width": 0.18896126105187172
+   },
+   "ratio_2.00": {
+    "f_min": 0.3582790542110962,
+    "f_max": 0.5,
+    "width": 0.14172094578890382
+   },
+   "ratio_3.00": {
+    "f_min": 0.23885270280739745,
+    "f_max": 0.3333333333333333,
+    "width": 0.09448063052593586
+   }
+  }
+ },
+ "grid_shared": [
+  {
+   "f": 0.0,
+   "stress_x_normal": 7.056,
+   "thermal_x_normal": 3.704,
+   "meets_depth": false,
+   "meets_floor": true,
+   "meets_both": false
+  },
+  {
+   "f": 0.05,
+   "stress_x_normal": 6.703,
+   "thermal_x_normal": 3.519,
+   "meets_depth": false,
+   "meets_floor": true,
+   "meets_both": false
+  },
+  {
+   "f": 0.1,
+   "stress_x_normal": 6.351,
+   "thermal_x_normal": 3.334,
+   "meets_depth": false,
+   "meets_floor": true,
+   "meets_both": false
+  },
+  {
+   "f": 0.15,
+   "stress_x_normal": 5.998,
+   "thermal_x_normal": 3.148,
+   "meets_depth": false,
+   "meets_floor": true,
+   "meets_both": false
+  },
+  {
+   "f": 0.2,
+   "stress_x_normal": 5.645,
+   "thermal_x_normal": 2.963,
+   "meets_depth": false,
+   "meets_floor": true,
+   "meets_both": false
+  },
+  {
+   "f": 0.25,
+   "stress_x_normal": 5.292,
+   "thermal_x_normal": 2.778,
+   "meets_depth": false,
+   "meets_floor": true,
+   "meets_both": false
+  },
+  {
+   "f": 0.3,
+   "stress_x_normal": 4.939,
+   "thermal_x_normal": 2.593,
+   "meets_depth": false,
+   "meets_floor": true,
+   "meets_both": false
+  },
+  {
+   "f": 0.35,
+   "stress_x_normal": 4.586,
+   "thermal_x_normal": 2.408,
+   "meets_depth": false,
+   "meets_floor": true,
+   "meets_both": false
+  },
+  {
+   "f": 0.4,
+   "stress_x_normal": 4.234,
+   "thermal_x_normal": 2.222,
+   "meets_depth": false,
+   "meets_floor": true,
+   "meets_both": false
+  },
+  {
+   "f": 0.45,
+   "stress_x_normal": 3.881,
+   "thermal_x_normal": 2.037,
+   "meets_depth": false,
+   "meets_floor": true,
+   "meets_both": false
+  },
+  {
+   "f": 0.5,
+   "stress_x_normal": 3.528,
+   "thermal_x_normal": 1.852,
+   "meets_depth": false,
+   "meets_floor": true,
+   "meets_both": false
+  },
+  {
+   "f": 0.55,
+   "stress_x_normal": 3.175,
+   "thermal_x_normal": 1.667,
+   "meets_depth": false,
+   "meets_floor": true,
+   "meets_both": false
+  },
+  {
+   "f": 0.6,
+   "stress_x_normal": 2.822,
+   "thermal_x_normal": 1.482,
+   "meets_depth": false,
+   "meets_floor": true,
+   "meets_both": false
+  },
+  {
+   "f": 0.65,
+   "stress_x_normal": 2.47,
+   "thermal_x_normal": 1.296,
+   "meets_depth": false,
+   "meets_floor": true,
+   "meets_both": false
+  },
+  {
+   "f": 0.7,
+   "stress_x_normal": 2.117,
+   "thermal_x_normal": 1.111,
+   "meets_depth": false,
+   "meets_floor": true,
+   "meets_both": false
+  },
+  {
+   "f": 0.75,
+   "stress_x_normal": 1.764,
+   "thermal_x_normal": 0.926,
+   "meets_depth": true,
+   "meets_floor": true,
+   "meets_both": true
+  },
+  {
+   "f": 0.8,
+   "stress_x_normal": 1.411,
+   "thermal_x_normal": 0.741,
+   "meets_depth": true,
+   "meets_floor": false,
+   "meets_both": false
+  },
+  {
+   "f": 0.85,
+   "stress_x_normal": 1.058,
+   "thermal_x_normal": 0.556,
+   "meets_depth": true,
+   "meets_floor": false,
+   "meets_both": false
+  },
+  {
+   "f": 0.9,
+   "stress_x_normal": 0.706,
+   "thermal_x_normal": 0.37,
+   "meets_depth": true,
+   "meets_floor": false,
+   "meets_both": false
+  },
+  {
+   "f": 0.95,
+   "stress_x_normal": 0.353,
+   "thermal_x_normal": 0.185,
+   "meets_depth": true,
+   "meets_floor": false,
+   "meets_both": false
+  },
+  {
+   "f": 1.0,
+   "stress_x_normal": 0.0,
+   "thermal_x_normal": 0.0,
+   "meets_depth": true,
+   "meets_floor": false,
+   "meets_both": false
+  }
+ ],
+ "weak_spec": {
+  "criterion": ">=50% reduction from patient baseline",
+  "f": 0.5,
+  "stress_x_normal": 3.5280600000000004,
+  "thermal_x_normal": 1.852,
+  "reading": "a 50% reduction still leaves 3.5 x normal stress output, which is clinically hyperhidrotic; the old spec was too weak to be a therapeutic target"
+ },
+ "overshoot": {
+  "f_complete": 1.0,
+  "thermal_x_normal": 0.0,
+  "reading": "complete shared block produces anhidrosis by construction; the floor is the reason a titratable, partial block is required"
+ },
+ "verdict": "A shared gain/throughput block has an admissible window of f = 0.717-0.798 (8.1 percentage points) if the thermal floor is 75% of normal. Use-dependence widens it: a 1.5x stress-over-thermal block ratio gives 0.478-0.667 (18.9 points), and 2x gives 0.358-0.500 (14.2 points). The static model cannot distinguish a gain block from a gland-throughput block at all, because both are pure multipliers; only the dynamic model separates them. The command node is the only statically selective target, and it is central."
+}

@@ -1,0 +1,5 @@
+{
+  "c": 1.9, "t": 1.0, "g_c": 1.0, "g_p": 3.7, "lam": 1.0, "K": 1.0, "kappa": 1.0,
+  "phi": 0.5, "beta": 0.8, "I_c": 2.038, "r_block": 0.1,
+  "note": "synthetic baseline for unified_model.py and model validation; not fitted to patients"
+}

@@ -1,0 +1,14 @@
+{
+  "source": "Iwase 1997 PMID 9203126, verbatim abstract; plus/minus type not stated",
+  "n_per_group": 5,
+  "site": "tibial glabrous sole; palmoplantar disease; not palmar measurement",
+  "resting_patients_bursts_min": [36.5, 1.5],
+  "resting_controls_bursts_min": [25.3, 4.2],
+  "mental_stress_patients_pct": [1003.3, 457.4],
+  "mental_stress_controls_pct": [142.2, 58.4],
+  "thermal_patients_pct": [290.0, 78.5],
+  "thermal_controls_pct": [78.3, 25.4],
+  "peroneal_significant": false,
+  "ssna_includes_vasoconstrictor_during_mental": true,
+  "source_printed_conclusion": "excessive responses to both mental and thermal stimuli"
+}
