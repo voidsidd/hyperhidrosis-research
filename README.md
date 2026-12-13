@@ -1,105 +1,55 @@
-# Drive versus gain — supplementary material
+# Drive versus gain
 
-This repository accompanies the manuscript
+Supplementary material and analysis code for the paper *Drive versus gain: an
+identifiability problem in primary palmar hyperhidrosis* by Siddarth D Murthy.
 
-> Siddarth D Murthy. **Drive versus gain: an identifiability problem in primary
-> palmar hyperhidrosis.**
+## What the paper is about
 
-It contains the manuscript source, the rendered preprint, the formal spine, the
-claim ledger, the six main-text figures, all Phase 3 analysis code and JSON
-outputs, and the two computational supplements. No wet-lab data are included.
-Metadata for the preprint and journal submission is in
-`85-preprint-and-submission-metadata.md`.
+Primary palmar hyperhidrosis (PPH) is excessive sweating of the palms. The usual
+explanation is an amplified emotional command acting on normal glands. The
+founding nerve-recording study also found an excessive response to heat, which
+is hard to square with a command-only account. This paper shows that the two
+measurements available identify only the product of drive and gain, never the
+two factors separately. It then applies that limit to NaV1.8 pharmacology, to
+genetic power, to drug delivery and to a therapeutic window, and ends with an
+experiment that could separate the possibilities.
 
-## Contents
+The full argument is in the PDF. Start there.
 
-| Path | Purpose |
+## Read the paper
+
+| File | What it is |
 |---|---|
-| `84-pph-shared-gain-paper.md` | manuscript source of truth |
-| `PPH_Shared_Gain_Preprint.pdf` | rendered preprint |
-| `82-formal-spine.md` | definitions, equations, identifiability proofs, specification |
-| `83-claim-ledger.md` | status of every substantive claim; retraction register retained |
-| `86-thermal-sudomotor-evidence-review.md` | structured thermal and thermoregulatory sudomotor evidence map |
-| `87-window-psa-and-model-evidence.md` | window PSA and Bayes-factor supplement |
-| `figures/` | main-text figures 1–6 |
-| `pipeline/phase3/*.py` | analysis, figure, bibliographic and QA scripts |
-| `pipeline/phase3/*.json` | computed outputs |
-| `pipeline/phase3/parameters/*.json` | machine-readable parameter files |
-| `pipeline/phase3/tests/` | automated tests |
-| `pipeline/phase3/environment.yml`, `requirements.txt` | clean environment |
-| `pipeline/phase3/REPRODUCE.md` | independent reproduction |
-| `pipeline/phase3/CLAIM_TO_SCRIPT.md` | claim-to-script mapping |
-| `pipeline/phase3/skat_skato.R` | SKAT/SKAT-O sensitivity template |
-| `pipeline/make_pdf_from_md.py` | markdown-to-PDF renderer |
-| `79-e58-suzetrigine-protocol.md` | decisive experiment protocol and E59 letter |
+| `PPH_Shared_Gain_Preprint.pdf` | the paper (17 pages, 6 figures, 6 tables) |
+| `84-pph-shared-gain-paper.md` | the source text |
 
-## Environment
+## Check the details
 
-Python 3.12 is recommended. From this directory:
+| File | What it is |
+|---|---|
+| `82-formal-spine.md` | model, definitions and proofs |
+| `83-claim-ledger.md` | every claim, its status and where it comes from |
+| `86-thermal-sudomotor-evidence-review.md` | what the thermal evidence does and does not support |
+| `87-window-psa-and-model-evidence.md` | uncertainty analyses for the window and the contrasts |
+| `79-e58-suzetrigine-protocol.md` | protocol for the proposed experiment |
+| `figures/` | figures 1 to 6 |
+
+## Run the code
+
+Python 3.12. NumPy, SciPy and Matplotlib are enough for the analyses; ReportLab
+builds the PDF.
 
 ```powershell
 python -m pip install -r pipeline/phase3/requirements.txt
-```
-
-The core analyses need only NumPy, SciPy and Matplotlib. PDF generation needs
-ReportLab. `pypdf` and `pypdfium2` are used only for QA and page rendering.
-
-## Reproduce the computations
-
-Run each script independently; every script writes a JSON next to itself.
-
-```powershell
 cd pipeline/phase3
-python phase3_transfer.py
-python phase3_decomposition.py
-python phase3_gwas_power.py
-python gwas_power_sensitivity.py
-python phase3_therapeutic.py
-python window_psa.py
-python model_evidence.py
-python phase3_pk.py
-python check_enrichment.py
-python check_effect_table.py
-python beta_uncertainty.py
-python pe_sensitivity.py
-python e58_power.py
-python e58_identifiability.py
-python thermal_review_search.py
-python thermal_review_candidates.py
-python audit_manuscript_consistency.py
-python audit_references.py
-python audit_text.py
+python phase3_transfer.py            # one example; each script writes its own JSON
+python -m unittest discover -s tests -v   # 13 tests
 ```
 
-Outputs include:
-
-- `phase3_transfer_results.json` — transfer exponent identifiability
-- `phase3_decomposition_results.json` — stress/thermal decomposition
-- `phase3_gwas_power_results.json`, `gwas_power_sensitivity_results.json` — burden and common-SNP power
-- `phase3_therapeutic_results.json` — absolute window and use-dependence
-- `window_psa_results.json` — propagated window uncertainty
-- `model_evidence_results.json` — JZS Bayes factors
-- `phase3_pk_results.json` — free exposure and IC50 multiples
-- `beta_uncertainty_results.json`, `pe_sensitivity_results.json`,
-  `e58_power_results.json`, `e58_identifiability_results.json` — propagated
-  exponent error, ductal Péclet sensitivity, and practical power of the
-  proposed experiment
-- `thermal_review_search.json`, `thermal_review_candidates.json` — search record
-  and ranked screening for supplement 86
-- `audit_manuscript_consistency.json`, `reference_audit_results.json`,
-  `text_audit_results.json` — automated manuscript checks
-
-## Reproduce the figures
-
-```powershell
-cd pipeline/phase3
-python make_paper_figures.py   # writes figures/fig1_model.png to fig4_delivery.png
-python make_fig5_window.py     # writes figures/fig5_therapeutic.png
-```
+`pipeline/phase3/REPRODUCE.md` lists every script. `CLAIM_TO_SCRIPT.md` maps each
+claim in the paper to the script that computes it.
 
 ## Rebuild the PDF
-
-From the release root:
 
 ```powershell
 python pipeline/make_pdf_from_md.py `
@@ -108,40 +58,25 @@ python pipeline/make_pdf_from_md.py `
   --title "Drive versus gain: an identifiability problem in primary palmar hyperhidrosis"
 ```
 
-## QA
+## What has been checked
 
-```powershell
-cd pipeline/phase3
-python qa_manuscript.py   # citations, cross-references, forbidden phrases
-python qa_pdf.py          # page count, images, required sections
-python render_pdf_pages.py
-python -m pytest tests -q
-```
+- 33 references verified against PubMed by PMID.
+- 13 automated tests pass.
+- The claim ledger covers 84 claims, including the ones that were retracted.
+- No wet-lab data were collected. Every number is quoted from a published source
+  or computed by the code here.
 
-## Audit trail
+`MANIFEST.sha256` lists the checksum of every file.
 
-- The formal spine supersedes the implicit model in earlier drafts.
-- The claim ledger records 84 claims. Latest round: independent thermal evidence
-  map; window PSA and Bayes factors; carrier frequency 82/1,304 = 6.29%
-  arithmetic vs source-printed 6.8%; ± meaning not stated in the Iwase
-  abstract; measurement layer SSNA ≠ sweat; φ_E/φ_T kept separate; burden vs
-  common-tag vs single-variant separated; NaV1.8 exponent measurement-error
-  envelope; ductal Péclet sensitivity; E58 practical power; model-comparison
-  synthetic validation; SKAT/SKAT-O template. Recompute counts with
-  `python pipeline/phase3/count_ledger.py`.
-- The retraction register remains in the claim ledger as an audit record. It is
-  not reproduced in the manuscript.
-- Earlier manuscript drafts are intentionally not included in the public
-  release, so that the corrected source is unambiguous.
+## Cite this
+
+See `CITATION.cff`. There is no DOI yet; it will be added when the repository is
+deposited in an archive.
 
 ## License
 
-- Manuscript, figures and supporting notes: Creative Commons Attribution 4.0
-  International (CC BY 4.0).
-- Analysis and rendering code: MIT License.
+Text, figures and notes: CC BY 4.0. Code: MIT.
 
-## Archive
+## Contact
 
-The repository is published at https://github.com/voidsidd/hyperhidrosis-research.
-Archive it in Zenodo or an institutional repository to obtain a DOI, and add the
-DOI to the manuscript before submission.
+Siddarth D Murthy, msiddarthd@gmail.com, ORCID 0009-0009-5190-0774.
